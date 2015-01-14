@@ -1,6 +1,6 @@
 Welcome to the ScrollThief wiki!
 
-## What it is now  
+## What Scroll Thief is now  
 Scroll Thief (working title) is a 3D puzzle/adventure game where the player controls a ninja whose mission is to sneak into an enemy shogun's estate and steal his battle plans (a scroll).  
 
 Below is a link to a video demo of Scroll Thief in its current state.  
