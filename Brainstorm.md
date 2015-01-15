@@ -23,3 +23,15 @@ Hey guys, this is where I wrote up some of my ideas for where we could take this
    -smoke bomb  
 
 
+
+
+So while looking through the code I'm going to note some of the improvements to design that I have thought of.
+   - Make an input interface and have the controller class take and use that interface rather than using the xbox controller directly (or something similar) that way swapping in the keyboard would be really quick and dynamic detection could become a possibility.
+
+   - Take out all level specific logic from the game model and create a Level base class, this would allow us to create different and very custom levels and swap them in an out at the end of one game.
+
+   - have a class that contains constant string values used throughout the game (such as game over reasons "spotted", etc) this would prevent bugs of mistyping and allow for easy change and addition in the future.
+
+  - have individual class resets pull from the current level, that way if you fail on level 2 it will reset you to the location desired in level 2 and thus removing the necessity that you start in the same position for each level.
+
+
