@@ -22,7 +22,7 @@ This game was made with very restricted resources (mostly time and manpower), an
 * Anything else we think of that would improve the player experience
 
 ### Details  
-The game is written in Java, and uses OpenGL. Currently, it supports Xbox controllers for Windows, but it might be a good idea to add keyboard controls too, so people who don't have access to a controller can still play. The more people on the team, the more ambitious we can be with the enhancements.  
+The game is written in Java, and uses OpenGL. Currently, it supports Xbox controllers for Windows, but it might be a good idea to add keyboard controls too, so people who don't have access to a controller can still play. 
 
 ### Current Team
 Jon Pimentel  
