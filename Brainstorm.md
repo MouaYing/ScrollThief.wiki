@@ -46,3 +46,13 @@ Ninja controls/movement options:
 * Flip while jumping (also discussed in team meeting)
 * Strafing. I love strafing.
 * Do we want the ninja to be bound with the camera when using the mouse, or separate?
+
+
+General Game Ideas:
+* Splash screen
+* Start menu
+* Options
+  * Mouse sensitivity
+  * Button configuration
+  * Difficulty
+  * Brightness
