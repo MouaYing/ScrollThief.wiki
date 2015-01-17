@@ -13,7 +13,7 @@ Hey guys, this is where I wrote up some of my ideas for where we could take this
    -bonus objectives, such as not being seen, don't kill any enemies, time limit  
    -mid-level challenges: key/locks, working with allies, riddles, lots of types of enemies  
 
-* User option ideas:  
+* User option ideas:
     * attacking, melee and distance attacks  
     * poison  
     * smoke bomb  
