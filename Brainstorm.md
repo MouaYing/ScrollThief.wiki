@@ -5,7 +5,7 @@ Hey guys, this is where I wrote up some of my ideas for where we could take this
 * Storyline: I think it would be cool to have a storyline of some type, even if it's really simple.  
     * This is where we could add something more unique to this game, such as the character having a super power or special skill.   
 
-* Level ideas:
+* Level ideas
     * scroll stealing  
     * poison the enemy  
     * plant item  
@@ -13,7 +13,7 @@ Hey guys, this is where I wrote up some of my ideas for where we could take this
     * bonus objectives, such as not being seen, don't kill any enemies, time limit  
     * mid-level challenges: key/locks, working with allies, riddles, lots of types of enemies  
 
-* User option ideas:
+* User option ideas
     * attacking, melee and distance attacks  
     * poison  
     * smoke bomb  
