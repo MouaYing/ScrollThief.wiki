@@ -40,3 +40,9 @@ So while looking through the code I'm going to note some of the improvements to 
   - have individual class resets pull from the current level, that way if you fail on level 2 it will reset you to the location desired in level 2 and thus removing the necessity that you start in the same position for each level.
 
 
+
+Ninja controls/movement options:
+* Dodge roll (discussed in team meeting on Thursday)
+* Flip while jumping (also discussed in team meeting)
+* Strafing. I love strafing.
+* Do we want the ninja to be bound with the camera when using the mouse, or separate?
