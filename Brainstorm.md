@@ -21,6 +21,7 @@ Hey guys, this is where I wrote up some of my ideas for where we could take this
   * park-our?  
   * impersonating enemy  
   * smoke bomb  
+  * blow darts
   * mid-level items/skills (like those previously mentioned)  
   * mid-level power-ups (temporary)  
     * speed
