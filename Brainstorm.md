@@ -6,12 +6,12 @@ Hey guys, this is where I wrote up some of my ideas for where we could take this
     * This is where we could add something more unique to this game, such as the character having a super power or special skill.   
 
 * Level ideas:
-   * scroll stealing  
-   * poison the enemy  
-   * plant item  
-   * kill enemy  
-   * bonus objectives, such as not being seen, don't kill any enemies, time limit  
-   * mid-level challenges: key/locks, working with allies, riddles, lots of types of enemies  
+  * scroll stealing  
+  * poison the enemy  
+  * plant item  
+  * kill enemy  
+  * bonus objectives, such as not being seen, don't kill any enemies, time limit  
+  * mid-level challenges: key/locks, working with allies, riddles, lots of types of enemies  
 
 * User option ideas:
     * attacking, melee and distance attacks  
