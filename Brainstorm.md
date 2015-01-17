@@ -14,14 +14,14 @@ Hey guys, this is where I wrote up some of my ideas for where we could take this
    -mid-level challenges: key/locks, working with allies, riddles, lots of types of enemies  
 
 * User option ideas:  
-** attacking, melee and distance attacks  
-** poison  
-** smoke bomb  
-** hiding in/behind objects/holes  
-** park-our?  
-** impersonating enemy  
-** smoke bomb  
-** mid-level items/skills (like those previously mentioned)  
+    * attacking, melee and distance attacks  
+    * poison  
+    * smoke bomb  
+    * hiding in/behind objects/holes  
+    * park-our?  
+    * impersonating enemy  
+    * smoke bomb  
+    * mid-level items/skills (like those previously mentioned)  
 
 
 
