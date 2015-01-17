@@ -22,7 +22,10 @@ Hey guys, this is where I wrote up some of my ideas for where we could take this
     * impersonating enemy  
     * smoke bomb  
     * mid-level items/skills (like those previously mentioned)  
-
+    * mid-level power-ups (temporary)  
+        * speed
+        * invisibility
+        * invulnerability
 
 
 
