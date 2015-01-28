@@ -11,8 +11,8 @@ This game is played on desktop with either an xbox controller or with keyboard a
 ### Game
 * Storyline
 * Set of levels
-* Ability to save to disk
-* Have resources load using multithread processing
+* Ability to save game progress to disk
+* Have resources load using multi-thread processing
 * Have awesome music at each stage of the game
 * Use great custom artwork
 
@@ -32,7 +32,7 @@ This game is played on desktop with either an xbox controller or with keyboard a
 * Ability to steal the target scroll
 
 ## Controls
-* Option to use xbox controller
+* Option to use Xbox 360 controller
 * Option to use keyboard and mouse
-* Option to change type of controls (ie. strafing)
+* Option to change type of controls (e.g. strafing)
  
