@@ -4,8 +4,11 @@
 A 3-D, action/adventure ninja stealth game. 
 The player is a young ninja that uses stealth to avoid guards as he traverses areas filled with obstacles and puzzles. His goal is to capture the enemy scrolls by fighting and defeating the enemy leaders.
 
-This game is played on desktop with either an xbox controller or with keyboard and mouse.
+Target: A non-install, quick experience. 
 
+System: This game is played on desktop with either an xbox 360 controller or with keyboard and mouse.
+
+Audience: 14-35 year old ninja enthusiasts.
 
 ## Technical Requirements
 ### Game
