@@ -9,6 +9,18 @@
         * Boss
 * Sound Effects
 
+##Art/Animations
+* Various splash screens
+* New boss
+    * Model
+    * Rigging
+    * Animations
+* New movement for ninja
+    * Combat
+    * Dodge roll?
+    * Strafe (first see if implementing controls is within scope)
+    * Walk backwards?
+
 ##Gameplay
 * Combat
 * Update control schemes
