@@ -8,6 +8,10 @@
         * Combat
         * Boss
 * Sound Effects
+    * Sword strike
+    * Whistle/shout when caught
+    * Boss roar
+    * Boss's fireball
 
 ##Art/Animations
 * Various splash screens
@@ -32,8 +36,7 @@
 * Boss AI
 
 ##Levels
-* 1 solid level
-* Level Generator or make level creation easier
+* 1 solid level with a satisfying boss encounter
 
 ##Story
 * Basic storyline
