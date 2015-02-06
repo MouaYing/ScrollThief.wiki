@@ -17,3 +17,9 @@
 ##Levels
 * 1 solid level
 * Level Generator or make level creation easier
+
+##Story
+* Basic storyline
+* Storytelling in game
+    * Loading screens
+    * Dialog boxes?
