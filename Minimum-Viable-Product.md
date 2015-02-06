@@ -1,5 +1,5 @@
-##Minimum Feature Set
-###Sound
+#Minimum Feature Set
+##Sound
 * Music
     * Title screen
     * Loading screen
@@ -9,11 +9,11 @@
         * Boss
 * Sound Effects
 
-###Gameplay
+##Gameplay
 * Combat
 * Update control schemes
     * Keyboard and Mouse
 
-###Levels
+##Levels
 * 1 solid level
 * Level Generator or make level creation easier
