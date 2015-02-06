@@ -35,3 +35,6 @@
 * Storytelling in game
     * Loading screens
     * Dialog boxes?
+
+##Bug Fixes
+* Collision detection
