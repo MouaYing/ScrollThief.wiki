@@ -11,6 +11,9 @@
 
 ##Art/Animations
 * Various splash screens
+* Visual feedback when player is damaged
+    * Player model flashes red
+    * Some kind of health bar
 * New boss
     * Model
     * Rigging
@@ -26,6 +29,7 @@
 * Dodge roll?
 * Update control schemes
     * Keyboard and Mouse
+* Boss AI
 
 ##Levels
 * 1 solid level
