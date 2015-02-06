@@ -23,6 +23,7 @@
 
 ##Gameplay
 * Combat
+* Dodge roll?
 * Update control schemes
     * Keyboard and Mouse
 
