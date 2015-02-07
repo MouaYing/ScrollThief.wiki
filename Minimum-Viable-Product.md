@@ -27,6 +27,7 @@
     * Dodge roll? (while cool, I think its too much extra work. with all we have to do I would say we put this as a stretch goal - Kevin)
     * Strafe (first see if implementing controls is within scope)
     * Walk backwards?
+* Pause Menu
 
 ##Gameplay
 * Combat
