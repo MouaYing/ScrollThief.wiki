@@ -50,3 +50,4 @@
 
 ##Bug Fixes
 * Collision detection
+* Enemy detecting Ninja
