@@ -35,7 +35,7 @@
 * Dodge roll? - (same as above)
 * Update control schemes
     * Keyboard and Mouse
-* Boss AI
+* Boss AI - Taft puts a bid on this
 * Easy Install
 
 ##Levels
