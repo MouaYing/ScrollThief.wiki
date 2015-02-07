@@ -38,6 +38,7 @@
 
 ##Levels
 * 1 solid level with a satisfying boss encounter
+* Easy wall creation
 
 ##Story
 * Basic storyline
