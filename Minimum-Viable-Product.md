@@ -22,6 +22,7 @@
     * Model
     * Rigging
     * Animations
+    * Texturing
 * New movement for ninja
     * Combat
     * Dodge roll? (while cool, I think its too much extra work. with all we have to do I would say we put this as a stretch goal - Kevin)
