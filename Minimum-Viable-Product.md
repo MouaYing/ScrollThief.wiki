@@ -24,13 +24,13 @@
     * Animations
 * New movement for ninja
     * Combat
-    * Dodge roll?
+    * Dodge roll? (while cool, I think its too much extra work. with all we have to do I would say we put this as a stretch goal - Kevin)
     * Strafe (first see if implementing controls is within scope)
     * Walk backwards?
 
 ##Gameplay
 * Combat
-* Dodge roll?
+* Dodge roll? - (same as above)
 * Update control schemes
     * Keyboard and Mouse
 * Boss AI
@@ -42,7 +42,7 @@
 * Basic storyline
 * Storytelling in game
     * Loading screens
-    * Dialog boxes?
+    * Dialog boxes? - solid yes from me -kevin
 
 ##Bug Fixes
 * Collision detection
