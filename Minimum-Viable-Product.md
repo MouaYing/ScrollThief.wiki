@@ -34,6 +34,7 @@
 * Update control schemes
     * Keyboard and Mouse
 * Boss AI
+* Easy Install
 
 ##Levels
 * 1 solid level with a satisfying boss encounter
