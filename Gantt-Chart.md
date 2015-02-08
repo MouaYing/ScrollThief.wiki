@@ -1,1 +1,1 @@
-Gantt Chart - Link
+![Gantt Chart - Link](https://raw.githubusercontent.com/MouaYing/ScrollThief/master/images/GanttChartFinal.png)
