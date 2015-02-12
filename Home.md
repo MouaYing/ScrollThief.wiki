@@ -5,6 +5,7 @@ Welcome to the ScrollThief wiki!
 * [Org Chart] (https://www.lucidchart.com/documents/view/2f824ab8-4ed9-4917-8a9f-865260ee1b20) 
 * [Requirements] (https://github.com/MouaYing/ScrollThief/wiki/Requirements)
 * [Pert Chart] (https://github.com/MouaYing/ScrollThief/wiki/Pert-Chart)
+* [Gantt Chart](https://github.com/MouaYing/ScrollThief/wiki/Gantt-Chart)
 
 ## What Scroll Thief is now  
 Scroll Thief (working title) is a 3D puzzle/adventure game where the player controls a ninja whose mission is to sneak into an enemy shogun's estate and steal his battle plans (a scroll).  
