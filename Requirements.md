@@ -33,30 +33,30 @@ Audience: 14-35 year old ninja enthusiasts.
 
 ## Technical Requirements
 ### Game
-* Storyline
-* Set of levels
-* Ability to save game progress to disk
-* Have resources load using multi-thread processing
-* Have awesome music at each stage of the game
-* Use great custom artwork
+* g.0.1 Storyline
+* g.0.2 Set of levels
+* g.0.3 Ability to save game progress to disk
+* g.0.4 Have resources load using multi-thread processing
+* g.0.5 Have awesome music at each stage of the game
+* g.0.6 Use great custom artwork
 
 ### Game Level
-* Contains a set of walls, tables, columns, etc
-* Guards that patrol and can spot the player
-* Target scroll at the end of each level
-* Strong and scary boss beast guarding each scroll
-* Custom dialog to help the player
-* Main menu and pause menu
+* l.0.1 Contains a set of walls, tables, columns, etc
+* l.0.2 Guards that patrol and can spot the player
+* l.0.3 Target scroll at the end of each level
+* l.0.4 Strong and scary boss beast guarding each scroll
+* l.0.5 Custom dialog to help the player
+* l.0.6 Main menu and pause menu
 
 ### Gameplay
-* Ability to move 360 degrees in any direction (3-D)
-* Ability to move at different speeds
-* Ability to jump and perform other acrobatics
-* Ability to attack using a sword
-* Ability to steal the target scroll
+* p.0.1 Ability to move 360 degrees in any direction (3-D)
+* p.0.2 Ability to move at different speeds
+* p.0.3 Ability to jump and perform other acrobatics
+* p.0.4 Ability to attack using a sword
+* p.0.5 Ability to steal the target scroll
 
 ## Controls
-* Option to use Xbox 360 controller
-* Option to use keyboard and mouse
-* Option to change type of controls (e.g. strafing)
+* c.0.1 Option to use Xbox 360 controller
+* c.0.2 Option to use keyboard and mouse
+* c.0.3 Option to change type of controls (e.g. strafing)
  
