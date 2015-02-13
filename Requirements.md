@@ -1,6 +1,18 @@
 # Scroll Thief Requirements
 
 ## Business Requirements
+### User Stories
+As a user I would like an enhanced loading experience to make transition into game play easier.
+As a user I would like a way of knowing how the loading is progressing to help me to know how much longer I have to wait to play.
+As a user I would like some music during loading to help draw me in and get me excited about the game play.
+As a user I would like some sound effects to make game play more of an experience.
+As a user I would like a more pleasing visual showing of information on the screen such as is commonly found in dialog boxes or pause menus.
+As a user I would like some sort of background story that would help pull me into the game experience and drive me towards the games objectives.
+As a user I would like a more consistent boss that corresponds to the genre and ties the game play to the story line.
+As a user I would like an easier install and setup process to facilitate playing on different devices without to much overhead.
+As a user I would like a easier game control experience that is similar to other game experiences or that is explained through dialog or tutorials.
+As a user I would like the ability to save my progress through levels and customize some of the settings with game controls.
+
 A 3-D, action/adventure ninja stealth game. 
 The player is a young ninja that uses stealth to avoid guards as he traverses areas filled with obstacles and puzzles. His goal is to capture the enemy scrolls by fighting and defeating the enemy leaders.
 
