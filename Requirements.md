@@ -21,7 +21,7 @@ As a user I would like an easier install and setup process to facilitate playing
 As a user I would like a easier game control experience that is similar to other game experiences or that is explained through dialog or tutorials.
 
 As a user I would like the ability to save my progress through levels and customize some of the settings with game controls.
-
+### General
 A 3-D, action/adventure ninja stealth game. 
 The player is a young ninja that uses stealth to avoid guards as he traverses areas filled with obstacles and puzzles. His goal is to capture the enemy scrolls by fighting and defeating the enemy leaders.
 
