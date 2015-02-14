@@ -26,13 +26,15 @@ As a user I would like a easier game control experience that is similar to other
 As a user I would like the ability to save my progress through levels and customize some of the settings with game controls.
 ### General
 A 3-D, action/adventure ninja stealth game. 
-The player is a young ninja that uses stealth to avoid guards as he traverses areas filled with obstacles and puzzles. His goal is to capture the enemy scrolls by fighting and defeating the enemy leaders.
+The player is a young ninja that uses stealth to avoid guards as he traverses areas filled with obstacles and puzzles. His goal is to capture the enemy scrolls by fighting and defeating the enemy leaders.  
+  
+Iconic elements: The game is meant to be largely puzzle-based. The player must observe enemy patterns and wait for the opportune moment to take action. This applies both to the stealth elements of the game, and the combat elements. The player should be rewarded for nimbleness, patience, caution, and for identifying vulnerabilities and exploiting them. This is not a game where you can charge through without thinking and mash buttons to clobber hordes of enemies
 
 Target: A non-install, quick experience. 
 
-System: This game is played on desktop with either an xbox 360 controller or with keyboard and mouse.
+System: This game is played on desktop with either an Xbox 360 controller or with keyboard and mouse.
 
-Audience: 14-35 year old ninja enthusiasts.
+Audience: 10-35 year old ninja enthusiasts.
 
 ## Technical Requirements
 ### Game
