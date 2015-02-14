@@ -1,13 +1,13 @@
 #Minimum Feature Set
 ##Sound
-* m.1 Music
+* m.1 Create music
     * m.1.1 Title screen
     * m.1.2 Loading screen
     * m.1.3 Gameplay
         * m.1.3.1 Sneaking
         * m.1.3.2 Combat
         * m.1.3.3 Boss
-* m.2 Sound Effects
+* m.2 Create sound effects
     * m.2.1 Sword strike
     * m.2.2 Whistle/shout when caught
     * m.2.3 Boss roar
