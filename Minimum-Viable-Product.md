@@ -27,6 +27,8 @@
 
 ##Art/Animations
 * a.1 Various splash screens
+    * a.1.1 Title screen
+    * a.1.2 Loading screen
 * a.2 Visual feedback when player is damaged
     * a.2.1 Player model flashes red
     * a.2.2 Some kind of health bar
