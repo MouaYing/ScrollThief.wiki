@@ -31,23 +31,23 @@
 * a.5 Pause Menu
 
 ##Gameplay
-* Combat
-* Dodge roll? - (same as above)
-* Update control schemes
-    * Keyboard and Mouse
-* Boss AI - Taft puts a bid on this
-* Easy Install
+* g.1 Combat
+* g.2 Dodge roll? - (same as above)
+* g.3 Update control schemes
+    * g.3.1 Keyboard and Mouse
+* g.4 Boss AI - Taft puts a bid on this
+* g.5 Easy Install
 
 ##Levels
-* 1 solid level with a satisfying boss encounter
-* Easy wall creation
+* l.1 1 solid level with a satisfying boss encounter
+* l.2 Easy wall creation
 
 ##Story
-* Basic storyline
-* Storytelling in game
-    * Loading screens
-    * Dialog boxes? - solid yes from me -kevin
+* s.1 Basic storyline
+* s.2 Storytelling in game
+    * s.2.1 Loading screens
+    * s.2.2 Dialog boxes? - solid yes from me -kevin
 
 ##Bug Fixes
-* Collision detection
-* Enemy detecting Ninja
+* b.1 Collision detection
+* b.2 Enemy detecting Ninja
