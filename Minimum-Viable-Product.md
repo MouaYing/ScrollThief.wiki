@@ -1,34 +1,34 @@
 #Minimum Feature Set
 ##Sound
-* Music
-    * Title screen
-    * Loading screen
-    * Gameplay
-        * Sneaking
-        * Combat
-        * Boss
-* Sound Effects
-    * Sword strike
-    * Whistle/shout when caught
-    * Boss roar
-    * Boss's fireball
+* m.1 Music
+    * m.1.1 Title screen
+    * m.1.2 Loading screen
+    * m.1.3 Gameplay
+        * m.1.3.1 Sneaking
+        * m.1.3.2 Combat
+        * m.1.3.3 Boss
+* m.2 Sound Effects
+    * m.2.1 Sword strike
+    * m.2.2 Whistle/shout when caught
+    * m.2.3 Boss roar
+    * m.2.4 Boss's fireball
 
 ##Art/Animations
-* Various splash screens
-* Visual feedback when player is damaged
-    * Player model flashes red
-    * Some kind of health bar
-* New boss
-    * Model
-    * Rigging
-    * Animations
-    * Texturing
-* New movement for ninja
-    * Combat
-    * Dodge roll? (while cool, I think its too much extra work. with all we have to do I would say we put this as a stretch goal - Kevin)
-    * Strafe (first see if implementing controls is within scope)
-    * Walk backwards?
-* Pause Menu
+* a.1 Various splash screens
+* a.2 Visual feedback when player is damaged
+    * a.2.1 Player model flashes red
+    * a.2.2 Some kind of health bar
+* a.3 New boss
+    * a.3.1 Model
+    * a.3.2 Rigging
+    * a.3.3 Animations
+    * a.3.4 Texturing
+* a.4 New movement for ninja
+    * a.4.1 Combat
+    * a.4.2 Dodge roll? (while cool, I think its too much extra work. with all we have to do I would say we put this as a stretch goal - Kevin)
+    * a.4.3 Strafe (first see if implementing controls is within scope)
+    * a.4.4 Walk backwards?
+* a.5 Pause Menu
 
 ##Gameplay
 * Combat
