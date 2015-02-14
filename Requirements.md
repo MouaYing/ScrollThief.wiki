@@ -19,7 +19,7 @@ As a user I would like some sort of background story that would help pull me int
 
 As a user I would like a more consistent boss that corresponds to the genre and ties the game play to the story line.
 
-As a user I would like an easier install and setup process to facilitate playing on different devices without to much overhead.
+As a user I would like an easier install and setup process to facilitate playing on different devices without too much overhead.
 
 As a user I would like a easier game control experience that is similar to other game experiences or that is explained through dialog or tutorials.
 
