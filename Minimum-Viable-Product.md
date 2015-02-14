@@ -35,19 +35,19 @@
 * g.2 Dodge roll? - (same as above)
 * g.3 Update control schemes
     * g.3.1 Keyboard and Mouse
-* g.4 Boss AI - Taft puts a bid on this
+* g.4 Boss AI
 * g.5 Easy Install
 
 ##Levels
-* l.1 1 solid level with a satisfying boss encounter
-* l.2 Easy wall creation
+* l.1 One solid level with a satisfying boss encounter
+* l.2 Easy wall creation when building level (algorithmically determine where walls go, instead of individually placing each wall)
 
 ##Story
 * s.1 Basic storyline
 * s.2 Storytelling in game
     * s.2.1 Loading screens
-    * s.2.2 Dialog boxes? - solid yes from me -kevin
+    * s.2.2 Dialog boxes in game that describes story? - solid yes from me -kevin
 
 ##Bug Fixes
-* b.1 Collision detection
-* b.2 Enemy detecting Ninja
+* b.1 Collision detection when ninja runs into a wall/obstacle
+* b.2 Enemy detecting Ninja is possibly too wide of an angle
