@@ -1,5 +1,8 @@
 # Scroll Thief Requirements
 
+## MVP
+[MVP] (https://github.com/MouaYing/ScrollThief/wiki/Minimum-Viable-Product)
+
 ## Business Requirements
 ### User Stories
 As a user I would like an enhanced loading experience to make transition into game play easier.
