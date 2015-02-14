@@ -1,7 +1,7 @@
 # Scroll Thief Requirements
 
-## MVP
-[MVP] (https://github.com/MouaYing/ScrollThief/wiki/Minimum-Viable-Product)
+## Minimum Viable Product
+[Minimum Viable Product] (https://github.com/MouaYing/ScrollThief/wiki/Minimum-Viable-Product)
 
 ## Business Requirements
 ### User Stories
