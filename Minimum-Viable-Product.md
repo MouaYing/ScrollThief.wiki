@@ -12,6 +12,18 @@
     * m.2.2 Whistle/shout when caught
     * m.2.3 Boss roar
     * m.2.4 Boss's fireball
+* m.3 Add Music to game
+    * m.3.1 Title screen
+    * m.3.2 Loading screen
+    * m.3.3 Gameplay
+        * m.3.3.1 When sneaking
+        * m.3.3.2 When in combat
+        * m.3.3.3 When fighting the boss
+* m.4 Add sound effects to game
+    * m.4.1 When sword strikes
+    * m.4.2 Whistle or shout when caught
+    * m.4.3 When boss roars
+    * m.4.4 When boss shoots its fireballs
 
 ##Art/Animations
 * a.1 Various splash screens
