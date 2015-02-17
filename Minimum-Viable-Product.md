@@ -33,11 +33,14 @@
     * a.2.1 Player model flashes red
     * a.2.2 Some kind of health bar
 * a.3 New boss
-    * a.3.1 Model
-    * a.3.2 Rigging
+    * a.3.1 3D Model
+    * a.3.2 Rigging model so it can be manipulated for animation
     * a.3.3 Animations
-    * a.3.4 Texturing
-* a.4 New movement for ninja
+        - a.3.3.1 Pouncing
+        - a.3.3.1 Charging up fireball
+        - a.3.3.3 Shooting fireball
+    * a.3.4 Texturing the model so it is colored correctly
+* a.4 New movement animations for ninja
     * a.4.1 Combat
     * a.4.2 Dodge roll? (while cool, I think its too much extra work. with all we have to do I would say we put this as a stretch goal - Kevin)
     * a.4.3 Strafe (first see if implementing controls is within scope)
