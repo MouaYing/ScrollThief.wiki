@@ -1,0 +1,1 @@
+We did a code review session for 50 minutes. We had a post-mortem for 10 minutes immediately afterwards.
